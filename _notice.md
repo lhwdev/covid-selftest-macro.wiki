@@ -1,0 +1,1 @@
+{"all": {"priority": "once", "title": "Hello, notification!"}}
