@@ -1,1 +1,1 @@
-{"all": {"priority": "once", "title": "Hello, notification!"}}
+{"all": {"priority": "once", "title": "Hello, notification!", "message": "hOI!!!"}}
