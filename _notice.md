@@ -1,1 +1,1 @@
-{"all": {"id": "3", "priority": "every", "title": "공지 기능을 넣어봤습니다! 와아아아!", "message": "버그가 생기거나 하면 업데이트하라고 알림을 넣겠습니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro'>개발자 사이트</a>"}}
+{"all": {"id": "4", "priority": "once", "title": "공지 기능을 넣어봤습니다! 와아아아!", "message": "버그가 생기거나 하면 업데이트하라고 알림을 넣겠습니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro'>개발자 사이트</a>"}}
