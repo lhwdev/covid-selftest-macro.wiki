@@ -1,1 +1,1 @@
-{"all": {"id": "err_not_working:v1.4", "priority": "every", "title": "공지", "message": "예약기능 뿐만이 아니라 앱 전반이 작동이 되지 않는 것을 확인했습니다. 당분간 교육청 사이트에서 자가진단을 해주세요. 버그가 고쳐지면 다시 공지로 알리겠습니다."}}
+{"all": {"id": "err_not_working:site_updated_to_hcs", "priority": "every", "title": "공지", "message": "교육청 자가진단 사이트와 api의 구조가 전반적으로 개편됨에 따라 앱을 전반적으로 수정하는 중입니다. 잠시 기다려 주세요."}}
