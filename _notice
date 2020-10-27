@@ -6,7 +6,7 @@
       "priority": "every",
       "version": null,
       "title": "안내",
-      "message": "최신 버전으로 업데이트해 주세요. <br/><a href="https://github.com/lhwdev/covid-selftest-macro/releases">링크</a> (app-release.apk가 보이지 않으면 Assets를 눌러주세요)"
+      "message": "최신 버전으로 업데이트해 주세요. <br/><a href=\"https://github.com/lhwdev/covid-selftest-macro/releases\">링크</a> (app-release.apk가 보이지 않으면 Assets를 눌러주세요)"
     }
   ]
 }
