@@ -10,7 +10,7 @@
     },
     {
       "id": "update",
-      "priority": "always",
+      "priority": "every",
       "version": "0.1..2.2",
       "title": "업데이트 안내",
       "message": "이 버전에서는 자동 자가진단 기능이 잘 작동하지 않는 것을 확인했습니다. 아래 링크에서 업데이트를 받아주세요.<br />https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.2/app-release.apk"
