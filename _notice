@@ -7,6 +7,15 @@
       "version": null,
       "title": "안내",
       "message": "이 앱을 사용하면, 이 앱을 사용함으로써 사용자가 불이익을 얻더라도 감수함에 동의하게 됩니다."
+    },
+    {
+      "id": "update",
+      "priority": "always",
+      "version": {
+        "from": { "major": 0, "minor": 1 }, "to": { "major": 2, "minor": 1 }
+      },
+      "title": "업데이트 안내",
+      "message": "이 버전에서는 자동 자가진단 기능이 잘 작동하지 않는 것을 확인했습니다. 아래 링크에서 업데이트를 받아주세요.<br />https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.2/app-release.apk"
     }
   ]
 }
