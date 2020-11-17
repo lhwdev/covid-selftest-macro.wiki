@@ -18,6 +18,7 @@
     {
       "id": "update to 2.5",
       "priority": "once",
+      "version": "2.4",
       "title":"업데이트 안내",
       "message": "일부 버그를 수정했습니다. 귀찮으시면 받지 않아도 되는 업데이트입니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.5/app-release.apk'>업데이트 다운로드 받기</a>"
     }
