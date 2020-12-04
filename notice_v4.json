@@ -15,6 +15,12 @@
       "version": "0.1..2.3",
       "title": "업데이트 안내",
       "message": "현재 버전에서는 자동 자가진단 기능이 가끔 작동하지 않는 버그를 확인했습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.4/app-release.apk'>업데이트 다운로드 받기</a>"
+    },{
+      "id": "bug_found_2_5",
+      "priority": "every",
+      "version": null,
+      "title": "안내",
+      "message": "자가진단 내부 시스템이 변경되어 자가진단이 작동하지 않습니다. 오류를 해결할 때까지 기다려주세요."
     }
   ]
 }
