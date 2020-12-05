@@ -14,7 +14,7 @@
       "priority": "every",
       "version": "0.1..2.5",
       "title": "안내",
-      "message": "자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.6/app-release.apk'>자가진단 메크로 v2.6 다운로드 받기</a>"
+      "message": "자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.6/app-release.apk'>자가진단 메크로 v2.6 다운로드 받기</a><br>+ 링크가 눌리지 않는다면 아래 주소를 직접 복사해서 웹 브라우저에서 열어주세요.<br>https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.6/app-release.apk"
     }
   ]
 }
