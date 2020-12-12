@@ -15,6 +15,13 @@
       "version": "0.1..2.5",
       "title": "안내",
       "message": "자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.6/app-release.apk'>자가진단 매크로 v2.6 다운로드 받기</a><br>+ 링크가 눌리지 않는다면 아래 주소를 직접 복사해서 웹 브라우저에서 열어주세요.<br>https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.6/app-release.apk"
-    }
+    },
+      {
+          "id": "error_broken",
+          "priority": "every",
+          "version": null,
+          "title": "버그 안내",
+          "message": "자가진단 웹사이트 구조가 바뀌어서 자가진단이 작동하지 않습니다. 버그를 고칠 때까지 교육청 자가진단 앱을 사용해 주세요."
+        }
   ]
 }
