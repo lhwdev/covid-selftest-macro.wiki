@@ -10,11 +10,18 @@
       "message": "이 앱을 사용하면, 이 앱을 사용함으로써 사용자가 불이익을 얻더라도 감수함에 동의하게 됩니다."
     },
     {
-      "id": "bug_fixed_to_2_7",
+      "id": "bug_fixed_to_2_8",
       "priority": "every",
       "version": "0.1..2.6",
       "title": "안내",
-      "message": "오랜만입니다.. 자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.7/app-release.apk'>자가진단 매크로 2.7 받기</a><br>업데이트 로그: <ul><li>UX 개선</li><li>자가진단이 안되는 버그 수정</li><li>이제 자가진단을 하기 위해 비밀번호를 입력해야 합니다.</li></ul>"
+      "message": "오랜만입니다.. 자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.8/app-release.apk'>자가진단 매크로 2.8 받기</a><br>업데이트 로그: <ul><li>UX 개선</li><li>자가진단이 안되는 버그 수정</li><li>이제 자가진단을 하기 위해 비밀번호를 입력해야 합니다.</li></ul>"
+    },
+    {
+      "id": "small_fixed_to_2_8",
+      "priority": "everyWithDoNotShowAgain",
+      "version": "2.7..2.7",
+      "title": "안내",
+      "message": "자가진단 예약을 켜놓고 앱을 다시 켜면 예약이 꺼져있는 걸로 표시되어서 당황하셨죠? 저도 당황했습니다. (...)<br>예약을 켜놓고 앱을 끄면 괜찮은데 다시 켜면 예약이 취소되게 짜놯더라고요. 거슬리신다면 업데이트해주시고, 귀찮으면 안하셔도 됩니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.8/app-release.apk'>자가진단 매크로 2.8 받기</a>"
     }
   ]
 }
