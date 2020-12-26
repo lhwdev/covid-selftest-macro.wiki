@@ -13,14 +13,14 @@
       "priority": "every",
       "version": "0.1..2.3",
       "title": "업데이트 안내",
-      "message": "현재 버전에서는 자동 자가진단 기능이 가끔 작동하지 않는 버그를 확인했습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.4/app-release.apk'>업데이트 다운로드 받기</a>"
+      "message": "현재 버전에서는 자동 자가진단 기능이 가끔 작동하지 않는 버그를 확인했습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.9/app-release.apk'>업데이트 다운로드 받기</a>"
     },
     {
       "id": "update to 2.7",
       "priority": "once",
       "version": "0.1..9.9",
       "title":"업데이트 안내",
-      "message": "자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.7/app-release.apk'>자가진단 매크로 2.7 받기</a><br>업데이트 로그: <ul><li>UX 개선</li><li>자가진단이 안되는 버그 수정</li><li>이제 자가진단을 하기 위해 비밀번호를 입력해야 합니다.</li></ul>"
+      "message": "자가진단 내부 시스템이 바뀌어 기존 앱에서는 자가진단이 되지 않습니다. 최신버전 자가진단 앱으로 업데이트해주세요.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.9/app-release.apk'>자가진단 매크로 2.7 받기</a><br>업데이트 로그: <ul><li>UX 개선</li><li>자가진단이 안되는 버그 수정</li><li>이제 자가진단을 하기 위해 비밀번호를 입력해야 합니다.</li></ul>"
     }
   ]
 }
