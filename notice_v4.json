@@ -22,12 +22,6 @@
       "version": "2.7..2.8",
       "title": "안내",
       "message": "자가진단을 꺼놔도 되는 버그를 수정했습니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.9/app-release.apk'>자가진단 매크로 2.9 받기</a>"
-    },{
-      "id": "2_9_api_error",
-      "priority": "once",
-      "version": "0.1..999.999",
-      "title": "안내",
-      "message": "현재 교육청 사이트 자체 오류로 이름과 생년월일을 입력하여 사용자 정보를 찾는 기능이 작동하지 않습니다. 이 앱 자체의 버그는 아닙니다..!"
     }
   ]
 }
