@@ -22,6 +22,13 @@
       "version": "2.7..2.8",
       "title": "안내",
       "message": "자가진단을 꺼놔도 되는 버그를 수정했습니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro/releases/download/v2.9/app-release.apk'>자가진단 매크로 2.9 받기</a>"
+    },
+    {
+      "id": "grade_migration",
+      "priority": "everyWithDoNotShowAgain",
+      "version": "0.1..99.99",
+      "title": "안내",
+      "message": "학년이 바뀌었습니다.\n공식 자가진단 사이트에서 다른 계정으로 로그인을 한 후 다시 회원정보를 입력하여 로그인하고, 새 비밀번호를 입력한 후에 이 앱에서 설정에 들어가 가장 아래의 완료를 눌러주세요."
     }
   ]
 }
