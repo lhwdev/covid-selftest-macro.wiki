@@ -1,1 +1,1 @@
-{"all": {"id": "err_not_working:site_updated_to_hcs", "priority": "every", "title": "공지", "message": "교육청 자가진단 사이트와 api의 구조가 전반적으로 개편됨에 따라 앱을 전반적으로 수정하는 중입니다. 잠시 기다려 주세요."}}
+{"all": {"id": "err_not_working:site_updated_to_hcs", "priority": "every", "title": "공지", "message": "업데이트를 해주세요. https://github.com/lhwdev/covid-selftest-macro"}}
