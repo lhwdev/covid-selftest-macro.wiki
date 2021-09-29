@@ -28,7 +28,7 @@
     	"priority": "everyWithDoNotShowAgain",
     	"version": "2.11..2.13",
     	"title": "업데이트 안내",
-    	"message": "최근 버전에서는 아주 낮은 확률로 자가진단이 실패하는 점을 수정했습니다..<br><a href='https://github.com/lhwdev/covid-selftest-macro'>다운로드 받기</a>"
+    	"message": "최근 버전에서는 아주 낮은 확률로 자가진단이 실패하는 점을 수정했습니다.. 잘 될려나<br><a href='https://github.com/lhwdev/covid-selftest-macro'>다운로드 받기</a>"
     }
   ]
 }
