@@ -19,7 +19,7 @@
     {
       "id": "updated_to_2_15_from_2_10",
       "priority": "every",
-      "version": "2.10..2.15",
+      "version": "2.10..2.14",
       "title": "업데이트 안내",
       "message": "업데이트를 받아주세요. 자가진단 예약이 불안정한 버그를 수정했습니다.<br><a href='https://github.com/lhwdev/covid-selftest-macro'>자가진단 매크로 사이트</a>"
     }
