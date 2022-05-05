@@ -10,11 +10,11 @@
       "message": "이 앱을 사용하면, 이 앱을 사용함으로써 사용자가 불이익을 얻더라도 감수함에 동의하게 됩니다.<br>그리고 이 앱을 사용한다면 <a href='https://github.com/lhwdev/covid-selftest-macro/blob/master/PRIVACY_POLICY.md'>개인정보 처리 방침</a>에 동의하게 됩니다."
     },
     {
-      "id": "updated_to_2_23",
+      "id": "updated_to_2_24",
       "priority": "every",
-      "version": "2.10..2.22",
+      "version": "2.10..2.23",
       "title": "업데이트 안내",
-      "message": "2.23 버전이 나왔습니다. 업데이트를 받아주세요..! <a href='https://github.com/lhwdev/covid-selftest-macro'>자가진단 매크로 사이트</a>"
+      "message": "2.24 버전이 나왔습니다. 업데이트를 받아주세요..! <a href='https://github.com/lhwdev/covid-selftest-macro'>자가진단 매크로 사이트</a>"
     },
     {
       "id": "new_session_2022",
